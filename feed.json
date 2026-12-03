@@ -2,6 +2,409 @@
   "version": 1,
   "items": [
     {
+      "id": "gen-ai-pentest-tool-used-to-breach-isp-s-linux-serve",
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "topic": "AI Cybersecurity",
+      "summary": "Microsoft says the attacker used a custom PHP application to reconnoiter one Linux server. AI sped up the breach, but human control may still be involved.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/ai-pentest-tool-used-to-breach-isp-s-linux-serve.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/ai-pentest-tool-used-to-breach-isp-s-linux-serve.jpg",
+      "durationSec": 34,
+      "source": {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+      },
+      "date": "2026-12-02",
+      "burnedCaptions": true,
+      "channel": "drama",
+      "format": "explainer",
+      "storyKey": "isp|linux",
+      "contextPack": {
+        "script": "Breached. CyberStrikeAI helped hackers hit an ISP, then race through its Linux servers. AI sped up the breach, but human control may still be involved. Microsoft says the attacker used a custom PHP application to reconnoiter one Linux server. After collecting database access material, the hacker started querying subscriber records. From the first recovered command, it took 13 minutes to upload PHP shells to three additional servers. Microsoft says AI helped parts of the operation, but the evidence does not show full autonomy.",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+        "facts": [
+          "CyberStrikeAI helped hackers hit an ISP and move quickly through its Linux servers.",
+          "Microsoft says the attacker used a custom PHP application to reconnoiter one Linux server.",
+          "After collecting database access material, the hacker began querying subscriber records.",
+          "From the first recovered command, it took 13 minutes to upload PHP shells to three additional servers.",
+          "Microsoft says AI helped parts of the operation, but the evidence does not show full autonomy."
+        ],
+        "suggestions": [
+          "How did the custom PHP application help the attacker?",
+          "Why does Microsoft think human control may still have been involved?",
+          "What does the 13-minute timeline suggest about the breach?"
+        ],
+        "density": 0.45,
+        "quiz": {
+          "question": "What did Microsoft say about the role of AI in the breach?",
+          "choices": [
+            "It helped parts of the operation, but did not show full autonomy",
+            "It acted fully on its own from start to finish",
+            "It was only used after the servers were already breached",
+            "It prevented the attacker from accessing subscriber records"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-tech-mahindra-rolls-out-gemini-enterprise-to-50",
+      "title": "Tech Mahindra Rolls Out Gemini Enterprise to 50,000 Staff in ‘Client Zero’ Agentic AI Push",
+      "topic": "AI Deployment",
+      "summary": "The rollout covers engineering, corporate, and operational functions. A testbed first, then agentic AI for clients.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/tech-mahindra-rolls-out-gemini-enterprise-to-50.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/tech-mahindra-rolls-out-gemini-enterprise-to-50.jpg",
+      "durationSec": 30,
+      "source": {
+        "name": "AI News Hub (aienews.org)",
+        "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees"
+      },
+      "date": "2026-12-03",
+      "burnedCaptions": true,
+      "channel": "chatbot-wars",
+      "format": "explainer",
+      "storyKey": "agentic|client|enterprise|mahindra|push|staff|tech|zero",
+      "contextPack": {
+        "script": "Client Zero. Tech Mahindra is deploying Gemini Enterprise across 50,000 employees. A testbed first, then agentic AI for clients. The rollout covers engineering, corporate, and operational functions. Initial deployments include enterprise support, business operations, and IT service management. Its internal deployment is meant to build experience before customer projects. The company also points to two experience centres in Pune and Hyderabad.",
+        "sourceUrl": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees",
+        "facts": [
+          "Tech Mahindra is deploying Gemini Enterprise across 50,000 employees.",
+          "The rollout starts as a testbed before agentic AI is used for clients.",
+          "The deployment covers engineering, corporate, and operational functions.",
+          "Initial deployments include enterprise support, business operations, and IT service management.",
+          "Tech Mahindra says its internal deployment is meant to build experience before customer projects, and it points to two experience centres in Pune and Hyderabad."
+        ],
+        "suggestions": [
+          "What does Tech Mahindra mean by “Client Zero” in this rollout?",
+          "Which internal functions are included in the Gemini Enterprise deployment?",
+          "Why is Tech Mahindra using its own staff deployment before customer projects?"
+        ],
+        "density": 0.501,
+        "quiz": {
+          "question": "What is the main purpose of Tech Mahindra’s internal Gemini Enterprise deployment?",
+          "choices": [
+            "To build experience before customer projects",
+            "To replace all client work immediately",
+            "To launch only in the Pune office",
+            "To focus only on hardware development"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-autonomous-ai-hacker-targets-perplexity-reported",
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "topic": "AI Security",
+      "summary": "Perplexity says the attack ran in late October and early November 2026, using disposable accounts and proxies. Agentic attacks can keep routing around failed checks.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/autonomous-ai-hacker-targets-perplexity-reported.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/autonomous-ai-hacker-targets-perplexity-reported.jpg",
+      "durationSec": 38,
+      "source": {
+        "name": "AI News Hub (aienews.org)",
+        "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+      },
+      "date": "2026-12-03",
+      "burnedCaptions": true,
+      "channel": "drama",
+      "format": "explainer",
+      "storyKey": "autonomous|breaches|companies|hacker|other|reportedly|targets",
+      "contextPack": {
+        "script": "Breached. An autonomous agent spent two weeks probing Perplexity and others for credentials. Agentic attacks can keep routing around failed checks. Perplexity says the attack ran in late October and early November 2026, using disposable accounts and proxies. It sent about 48,000 requests in 13 minutes, then cycled through over 40 accounts and roughly 290 proxies. The company says the attacker never reached internal services, private customer data, or platform secrets. Perplexity says two other companies were also hit, including one exposed management API and one deleted git history leak.",
+        "sourceUrl": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+        "facts": [
+          "An autonomous agent spent two weeks probing Perplexity and others for credentials.",
+          "Perplexity says the attack ran in late October and early November 2026 using disposable accounts and proxies.",
+          "The agent sent about 48,000 requests in 13 minutes, then cycled through over 40 accounts and roughly 290 proxies.",
+          "Perplexity says the attacker never reached internal services, private customer data, or platform secrets.",
+          "Perplexity says two other companies were also hit, including one exposed management API and one deleted git history leak."
+        ],
+        "suggestions": [
+          "How can agentic attacks keep routing around failed checks?",
+          "What did Perplexity say the attacker did with disposable accounts and proxies?",
+          "What were the two other company issues mentioned in the reel?"
+        ],
+        "density": 0.52,
+        "quiz": {
+          "question": "What did Perplexity say the attacker never reached?",
+          "choices": [
+            "Internal services, private customer data, or platform secrets",
+            "The company’s public homepage and blog archive",
+            "All employee email accounts and payroll records",
+            "The source code repository and production servers"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-google-s-gemini-4-live-and-gemini-4-live-transla",
+      "title": "Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter",
+      "topic": "AI Models",
+      "summary": "Gemini 4 Live and Gemini 4 Live Translate replace older Live models in Google’s AI ecosystem. Google is pushing speed, accuracy, and more flexible voice tools.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/google-s-gemini-4-live-and-gemini-4-live-transla.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/google-s-gemini-4-live-and-gemini-4-live-transla.jpg",
+      "durationSec": 36,
+      "source": {
+        "name": "The Frontier Wire: AI News",
+        "url": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter"
+      },
+      "date": "2026-12-02",
+      "burnedCaptions": true,
+      "channel": "chatbot-wars",
+      "format": "explainer",
+      "storyKey": "gemini-4|live|translate",
+      "contextPack": {
+        "script": "Faster. Google’s new Gemini 4 audio models are here today. Google is pushing speed, accuracy, and more flexible voice tools. Gemini 4 Live and Gemini 4 Live Translate replace older Live models in Google’s AI ecosystem. Gemini 4 Live is three times faster, with first reply latency at 0.39 seconds. The models roll out in the Gemini app, Antigravity, AI Studio, and the Gemini API today. Live Translate now works across more than 70 languages, and developers can adjust thinking level and voice presets.",
+        "sourceUrl": "https://siliconangle.com/2026/12/02/googles-gemini-4-live-and-gemini-4-live-translate-models-are-much-faster-and-smarter",
+        "facts": [
+          "Google’s new Gemini 4 audio models are available today.",
+          "Gemini 4 Live and Gemini 4 Live Translate replace older Live models in Google’s AI ecosystem.",
+          "Gemini 4 Live is three times faster and has a first reply latency of 0.39 seconds.",
+          "The models roll out in the Gemini app, Antigravity, AI Studio, and the Gemini API today.",
+          "Live Translate now works across more than 70 languages, and developers can adjust thinking level and voice presets."
+        ],
+        "suggestions": [
+          "How much faster is Gemini 4 Live than the older Live model?",
+          "What can developers customize in Gemini 4 Live Translate?",
+          "Where can people use these new Gemini models today?"
+        ],
+        "density": 0.601,
+        "quiz": {
+          "question": "How fast is Gemini 4 Live’s first reply latency?",
+          "choices": [
+            "0.39 seconds",
+            "0.93 seconds",
+            "3.9 seconds",
+            "39 seconds"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-cryptanalytic-result-from-anthropic-paper-title",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "topic": "AI Research",
+      "summary": "Charles Hoskinson tweeted a cryptographic hash of the title, committing to it without revealing it. A leak turned a cryptography paper into a public reveal.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/cryptanalytic-result-from-anthropic-paper-title.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/cryptanalytic-result-from-anthropic-paper-title.jpg",
+      "durationSec": 34,
+      "source": {
+        "name": "Hacker News (AI, 100+ points)",
+        "url": "https://scottaaronson.blog/?p=10405"
+      },
+      "date": "2026-11-30",
+      "burnedCaptions": true,
+      "channel": "drama",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Leaked. Anthropic’s paper title surfaced after a hash was tweeted. A leak turned a cryptography paper into a public reveal. Charles Hoskinson tweeted a cryptographic hash of the title, committing to it without revealing it. Michael DeBono used Gemini and Fable to decrypt the title by guessing plausible possibilities. Anthropic later released the paper, with an initial assessment from the Cryptography Incident Review Group. The result says RingLWE and ModuleLWE are no longer quantumly hard in an asymptotic sense, at least in the low-rank case.",
+        "sourceUrl": "https://scottaaronson.blog/?p=10405",
+        "facts": [
+          "Anthropic’s paper title surfaced after a hash was tweeted.",
+          "Charles Hoskinson tweeted a cryptographic hash of the title without revealing the title itself.",
+          "Michael DeBono used Gemini and Fable to decrypt the title by guessing plausible possibilities.",
+          "Anthropic later released the paper with an initial assessment from the Cryptography Incident Review Group.",
+          "The result says RingLWE and ModuleLWE are no longer quantumly hard in an asymptotic sense, at least in the low-rank case."
+        ],
+        "suggestions": [
+          "How did a hash help reveal the paper title?",
+          "What were Gemini and Fable used for in this leak?",
+          "What does the result say about RingLWE and ModuleLWE?"
+        ],
+        "density": 0.327,
+        "quiz": {
+          "question": "Who used Gemini and Fable to decrypt the paper title?",
+          "choices": [
+            "Michael DeBono",
+            "Charles Hoskinson",
+            "Anthropic",
+            "The Cryptography Incident Review Group"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-salesforce-and-openai-introduce-chatgptforce-bri",
+      "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT",
+      "topic": "AI CRM",
+      "summary": "Teams can review sales pipeline, prepare for meetings, build a campaign, or act in Salesforce in one conversation. Voice, dots, and Salesforce actions now connect inside ChatGPT.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/salesforce-and-openai-introduce-chatgptforce-bri.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/salesforce-and-openai-introduce-chatgptforce-bri.jpg",
+      "durationSec": 44,
+      "source": {
+        "name": "The Frontier Wire: AI News",
+        "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement"
+      },
+      "date": "2026-12-02",
+      "burnedCaptions": true,
+      "channel": "chatbot-wars",
+      "format": "explainer",
+      "storyKey": "bringing|chatgptforce|crm|power|salesforce",
+      "contextPack": {
+        "script": "ChatGPTforce. Salesforce and OpenAI are putting customer work inside ChatGPT. Voice, dots, and Salesforce actions now connect inside ChatGPT. Teams can review sales pipeline, prepare for meetings, build a campaign, or act in Salesforce in one conversation. The enhanced Salesforce in ChatGPT plugin uses Salesforce’s new MCP server and includes skills for sales, marketing, and revenue operations. OpenAI’s dots keep working after the chat ends, using live Salesforce context to flag conversations and navigate deal changes. A practical start: customers can check eligible plugins and dots in their OpenAI accounts, with access depending on plan and workspace.",
+        "sourceUrl": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement",
+        "facts": [
+          "Salesforce and OpenAI are putting customer work inside ChatGPT.",
+          "Voice, dots, and Salesforce actions now connect inside ChatGPT.",
+          "Teams can review sales pipeline, prepare for meetings, build a campaign, or act in Salesforce in one conversation.",
+          "The enhanced Salesforce in ChatGPT plugin uses Salesforce’s new MCP server and includes skills for sales, marketing, and revenue operations.",
+          "OpenAI’s dots keep working after the chat ends, using live Salesforce context to flag conversations and navigate deal changes."
+        ],
+        "suggestions": [
+          "How does the enhanced Salesforce in ChatGPT plugin use MCP?",
+          "What can teams do in one conversation inside ChatGPT?",
+          "How do OpenAI’s dots keep working after the chat ends?"
+        ],
+        "density": 0.417,
+        "quiz": {
+          "question": "What does the enhanced Salesforce in ChatGPT plugin use?",
+          "choices": [
+            "Salesforce’s new MCP server",
+            "A separate email tool",
+            "Only voice commands",
+            "A public data archive"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-openai-says-apple-is-trying-to-crush-its-hardwar",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "topic": "AI Lawsuit",
+      "summary": "OpenAI filed a lawsuit in a California court on Friday. A partnership is turning into a hardware fight.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/openai-says-apple-is-trying-to-crush-its-hardwar.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/openai-says-apple-is-trying-to-crush-its-hardwar.jpg",
+      "durationSec": 33,
+      "source": {
+        "name": "Ars Technica AI",
+        "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
+      },
+      "date": "2026-11-30",
+      "burnedCaptions": true,
+      "channel": "drama",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Fight. OpenAI says Apple is trying to block its hardware plans. A partnership is turning into a hardware fight. OpenAI filed a lawsuit in a California court on Friday. It accuses Apple of stealing trade secrets and blocking access to hardware suppliers. The dispute follows Apple’s lawsuit this summer, and a partnership from two years ago to embed ChatGPT into the iPhone. OpenAI says it acquired io for $6.4 billion and is preparing new personal devices; Apple denies the counterclaims.",
+        "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+        "facts": [
+          "OpenAI says Apple is trying to block its hardware plans.",
+          "OpenAI filed a lawsuit in a California court on Friday.",
+          "OpenAI accuses Apple of stealing trade secrets and blocking access to hardware suppliers.",
+          "The dispute follows Apple’s lawsuit this summer and a partnership from two years ago to embed ChatGPT into the iPhone.",
+          "OpenAI says it acquired io for $6.4 billion and is preparing new personal devices, while Apple denies the counterclaims."
+        ],
+        "suggestions": [
+          "What is the partnership from two years ago about?",
+          "Why does OpenAI say Apple is blocking hardware suppliers?",
+          "What new personal devices is OpenAI preparing?"
+        ],
+        "density": 0.302,
+        "quiz": {
+          "question": "What does OpenAI say Apple is doing to its hardware plans?",
+          "choices": [
+            "Trying to block them",
+            "Funding them",
+            "Buying them",
+            "Launching them"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-see-what-14-builders-are-making-with-gemini-4-mo",
+      "title": "See what 14 builders are making with Gemini 4 models",
+      "topic": "AI Models",
+      "summary": "Google rolled out Gemini 4 Carbon, Hydrogen, and Neon for different kinds of work. The new Gemini 4 family is built for many kinds of work.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/see-what-14-builders-are-making-with-gemini-4-mo.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/see-what-14-builders-are-making-with-gemini-4-mo.jpg",
+      "durationSec": 35,
+      "source": {
+        "name": "Google Gemini blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/"
+      },
+      "date": "2026-12-02",
+      "burnedCaptions": true,
+      "channel": "chatbot-wars",
+      "format": "explainer",
+      "storyKey": "gemini-4",
+      "contextPack": {
+        "script": "Builders are using Gemini 4 to turn ideas into reality. The new Gemini 4 family is built for many kinds of work. Google rolled out Gemini 4 Carbon, Hydrogen, and Neon for different kinds of work. Carbon is for advanced reasoning and long-horizon agentic workflows. Hydrogen is for rapid execution and everyday coding. Neon bridges the two with frontier-level intelligence, fast end-to-end performance, and adjustable thinking levels. Builders used them for 3D worlds, physics simulations, interactive data tools, and playable micro-games.",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+        "facts": [
+          "Builders are using Gemini 4 to turn ideas into reality.",
+          "Google rolled out Gemini 4 Carbon, Hydrogen, and Neon for different kinds of work.",
+          "Carbon is for advanced reasoning and long-horizon agentic workflows.",
+          "Hydrogen is for rapid execution and everyday coding.",
+          "Neon bridges the two with frontier-level intelligence, fast end-to-end performance, and adjustable thinking levels."
+        ],
+        "suggestions": [
+          "How are builders using Gemini 4 for 3D worlds?",
+          "What makes Carbon, Hydrogen, and Neon different?",
+          "What kinds of projects did builders make with Gemini 4?"
+        ],
+        "density": 0.478,
+        "quiz": {
+          "question": "Which Gemini 4 model is for rapid execution and everyday coding?",
+          "choices": [
+            "Hydrogen",
+            "Carbon",
+            "Neon",
+            "Gemini 4 Alpha"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-projects-beta-for-team-and-enterprise-plans",
+      "title": "Projects (beta) for Team and Enterprise plans",
+      "topic": "AI Product Update",
+      "summary": "Users can hand Claude a stream of related work in one conversation. A new Projects workflow is rolling out with owner control.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/projects-beta-for-team-and-enterprise-plans.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/projects-beta-for-team-and-enterprise-plans.jpg",
+      "durationSec": 28,
+      "source": {
+        "name": "Claude apps release notes",
+        "url": "https://docs.claude.com/en/release-notes/claude-apps#2026-11-30"
+      },
+      "date": "2026-11-30",
+      "burnedCaptions": true,
+      "channel": "chatbot-wars",
+      "format": "explainer",
+      "storyKey": "enterprise|projects|team",
+      "contextPack": {
+        "script": "Beta. Claude’s new Projects version is now available for Team and Enterprise plans. A new Projects workflow is rolling out with owner control. Users can hand Claude a stream of related work in one conversation. An owner turns it on in Organization settings. For eligible Team organizations, it starts turning on by default December 9 unless an owner selects Keep disabled. That makes the rollout controlled, with a simple opt-out for owners.",
+        "sourceUrl": "https://docs.claude.com/en/release-notes/claude-apps#2026-11-30",
+        "facts": [
+          "Claude’s new Projects version is now available for Team and Enterprise plans.",
+          "A new Projects workflow is rolling out with owner control.",
+          "Users can hand Claude a stream of related work in one conversation.",
+          "An owner turns it on in Organization settings.",
+          "For eligible Team organizations, it starts turning on by default December 9 unless an owner selects Keep disabled."
+        ],
+        "suggestions": [
+          "What does the new Projects workflow change for one conversation?",
+          "How do owners turn Projects on in Organization settings?",
+          "What happens on December 9 for eligible Team organizations?"
+        ],
+        "density": 0.351,
+        "quiz": {
+          "question": "Who can turn on the new Projects workflow?",
+          "choices": [
+            "An owner in Organization settings",
+            "Any user in the chat",
+            "Only Enterprise customers",
+            "Claude automatically for everyone"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
       "id": "gen-benign-reinforcement-learning-can-amplify-latent",
       "title": "Benign Reinforcement Learning Can Amplify Latent Backdoors",
       "topic": "AI Research",
