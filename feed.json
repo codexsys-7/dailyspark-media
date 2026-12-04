@@ -2,6 +2,50 @@
   "version": 1,
   "items": [
     {
+      "id": "gen-rumors-of-the-encryption-ai-apocalypse-keep-comi",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "topic": "AI Encryption",
+      "summary": "Anthropic, OpenAI, Cloudflare, and others backed US guidance on Wednesday night. The rush is real, but today’s break isn’t catastrophic.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/rumors-of-the-encryption-ai-apocalypse-keep-comi.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/rumors-of-the-encryption-ai-apocalypse-keep-comi.jpg",
+      "durationSec": 31,
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+      },
+      "date": "2026-12-03",
+      "burnedCaptions": true,
+      "channel": "drama",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Panic. AI fears are pushing tech giants toward post-quantum cryptography. The rush is real, but today’s break isn’t catastrophic. Anthropic, OpenAI, Cloudflare, and others backed US guidance on Wednesday night. Matthew Prince warned of a big deal and urged post-quantum standards for encrypted systems. But CISA said the threats were not immediate or widespread. The Anthropic research was narrower than rumors, and the RSA-2048 crack rumor was wrong.",
+        "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+        "facts": [
+          "AI fears are pushing tech giants toward post-quantum cryptography.",
+          "Anthropic, OpenAI, Cloudflare, and others backed US guidance on Wednesday night.",
+          "Matthew Prince warned of a big deal and urged post-quantum standards for encrypted systems.",
+          "CISA said the threats were not immediate or widespread.",
+          "The Anthropic research was narrower than rumors, and the RSA-2048 crack rumor was wrong."
+        ],
+        "suggestions": [
+          "What is post-quantum cryptography?",
+          "Why did CISA say the threat was not immediate or widespread?",
+          "What exactly was narrower about the Anthropic research?"
+        ],
+        "density": 0.526,
+        "quiz": {
+          "question": "What did CISA say about the threats?",
+          "choices": [
+            "They were not immediate or widespread",
+            "They had already broken RSA-2048",
+            "They were confirmed to affect every encrypted system",
+            "They were only about quantum-resistant email apps"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
       "id": "gen-gaurav-munjal-s-new-consumer-ai-startup-magic-ra",
       "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
       "topic": "AI Startup",
