@@ -2,6 +2,630 @@
   "version": 1,
   "items": [
     {
+      "id": "gen-gaurav-munjal-s-new-consumer-ai-startup-magic-ra",
+      "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
+      "topic": "AI Startup",
+      "summary": "Munjal raised $11 Mn for Magic Inc at a $55 Mn post-money valuation. Munjal’s comeback spans Magic, Airlearn, and a new VC fund.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/gaurav-munjal-s-new-consumer-ai-startup-magic-ra.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/gaurav-munjal-s-new-consumer-ai-startup-magic-ra.jpg",
+      "durationSec": 36,
+      "source": {
+        "name": "AI News Hub (aienews.org)",
+        "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/"
+      },
+      "date": "2026-12-04",
+      "burnedCaptions": true,
+      "channel": "drama",
+      "format": "explainer",
+      "storyKey": "consumer|gaurav|magic|mn|munjal|raises|startup|valuation",
+      "contextPack": {
+        "script": "Returned. Gaurav Munjal is back with Magic Inc after Unacademy’s sale. Munjal’s comeback spans Magic, Airlearn, and a new VC fund. Munjal raised $11 Mn for Magic Inc at a $55 Mn post-money valuation. Peak XV Partners led the round. Blume Ventures, Activate, 3one4 Capital, and angels joined. Magic Inc is also expected to acquire language-learning app Airlearn from upGrad. Munjal and Roman Saini are also raising ₹700 Cr for Longshot Capital, focused on AI and deeptech.",
+        "sourceUrl": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+        "facts": [
+          "Gaurav Munjal is back with Magic Inc after Unacademy’s sale.",
+          "Munjal’s comeback spans Magic, Airlearn, and a new VC fund.",
+          "Magic Inc raised $11 Mn at a $55 Mn post-money valuation.",
+          "Peak XV Partners led the round, and Blume Ventures, Activate, 3one4 Capital, and angels joined.",
+          "Magic Inc is also expected to acquire the language-learning app Airlearn from upGrad."
+        ],
+        "suggestions": [
+          "What is Magic Inc planning to do next?",
+          "Why is Airlearn part of Munjal’s comeback?",
+          "What is Longshot Capital focused on?"
+        ],
+        "density": 0.412,
+        "quiz": {
+          "question": "Which investor led Magic Inc’s $11 Mn round?",
+          "choices": [
+            "Peak XV Partners",
+            "Blume Ventures",
+            "Activate",
+            "3one4 Capital"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-claude-terraform-provider-is-now-in-beta",
+      "title": "Claude Terraform provider is now in beta",
+      "topic": "AI Dev Tools",
+      "summary": "It manages organization resources like workspaces, service accounts, Workload Identity Federation issuers, and federation rules. Install it from the Terraform Registry.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/claude-terraform-provider-is-now-in-beta.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/claude-terraform-provider-is-now-in-beta.jpg",
+      "durationSec": 36,
+      "source": {
+        "name": "Claude Developer Platform release notes",
+        "url": "https://docs.claude.com/en/release-notes/overview#2026-12-03"
+      },
+      "date": "2026-12-03",
+      "burnedCaptions": true,
+      "channel": "chatbot-wars",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Beta. Anthropic launched a Terraform provider for Claude Platform resources. Install it from the Terraform Registry. It manages organization resources like workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources: agents, environments, vaults, and skills. On Claude Models on Google Cloud and Claude Platform on AWS, you can manage many of these resources. On Claude Managed Agents on Amazon Bedrock, you can manage agents, memory stores, and memories.",
+        "sourceUrl": "https://docs.claude.com/en/release-notes/overview#2026-12-03",
+        "facts": [
+          "Anthropic launched a Terraform provider for Claude Platform resources in beta.",
+          "You can install the provider from the Terraform Registry.",
+          "It manages organization resources like workspaces, service accounts, Workload Identity Federation issuers, and federation rules.",
+          "It also manages Claude Managed Agents resources including agents, environments, vaults, and skills.",
+          "On Claude Models on Google Cloud and Claude Platform on AWS, many of these resources can be managed, and on Claude Managed Agents on Amazon Bedrock, you can manage agents, memory stores, and memories."
+        ],
+        "suggestions": [
+          "Which Claude resources can the Terraform provider manage?",
+          "Where do you install the Terraform provider from?",
+          "What can you manage on Claude Managed Agents on Amazon Bedrock?"
+        ],
+        "density": 0.602,
+        "quiz": {
+          "question": "Where can you install the Claude Terraform provider from?",
+          "choices": [
+            "The Terraform Registry",
+            "The Claude Models console",
+            "Amazon Bedrock",
+            "Google Cloud Marketplace"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-mattpocock-skills-skills-for-real-engineers",
+      "title": "mattpocock/skills: Skills for Real Engineers",
+      "topic": "Repo Radar",
+      "summary": "It has 339,030 stars on GitHub and gained 743 stars today on GitHub Trending. Practical agent skills, built for real engineering workflows.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/mattpocock-skills-skills-for-real-engineers.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/mattpocock-skills-skills-for-real-engineers.jpg",
+      "durationSec": 37,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/mattpocock/skills"
+      },
+      "date": "2026-12-04",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "storyKey": "engineers|real|skills",
+      "contextPack": {
+        "script": "Trending. This repo packages agent skills for real engineering, not vibe coding. Practical agent skills, built for real engineering workflows. It has 339,030 stars on GitHub and gained 743 stars today on GitHub Trending. The skills are small, easy to adapt, and composable. They work with any model. Run /setup-matt-pocock-skills once per repo. It asks about your issue tracker, labels, and where to save docs. One fun example: a Show HN post titled \"Show HN: SadServers – Test your Linux troubleshooting skills\".",
+        "sourceUrl": "https://github.com/mattpocock/skills",
+        "facts": [
+          "The repo packages agent skills for real engineering, not vibe coding.",
+          "The skills are described as small, easy to adapt, and composable.",
+          "They work with any model.",
+          "The repo has 339,030 stars on GitHub and gained 743 stars today on GitHub Trending.",
+          "Running /setup-matt-pocock-skills once per repo asks about your issue tracker, labels, and where to save docs."
+        ],
+        "suggestions": [
+          "What does it mean that these skills are built for real engineering workflows?",
+          "How does /setup-matt-pocock-skills customize the repo for a team?",
+          "Why would composable skills matter for using different AI models?"
+        ],
+        "density": 0.4,
+        "quiz": {
+          "question": "What does the /setup-matt-pocock-skills command ask about?",
+          "choices": [
+            "Your issue tracker, labels, and where to save docs",
+            "Your GPU model, API budget, and training dataset",
+            "Your browser settings, font size, and color theme",
+            "Your code editor, operating system, and internet speed"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-doordash-confirms-user-data-was-lost-in-ai-enabl",
+      "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+      "topic": "AI Security",
+      "summary": "Phone numbers, emails, home addresses and other customer data were accessed. DoorDash warns users to watch for phishing and suspicious activity.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/doordash-confirms-user-data-was-lost-in-ai-enabl.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/doordash-confirms-user-data-was-lost-in-ai-enabl.jpg",
+      "durationSec": 31,
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/"
+      },
+      "date": "2026-12-04",
+      "burnedCaptions": true,
+      "channel": "drama",
+      "format": "explainer",
+      "storyKey": "ai-enabled|doordash",
+      "contextPack": {
+        "script": "Breached. DoorDash says unauthorized actors used AI tools to access user data. DoorDash warns users to watch for phishing and suspicious activity. Phone numbers, emails, home addresses and other customer data were accessed. DoorDash says the information was stolen between October 22nd and November 25th. No government IDs, bank accounts, credit cards or passwords were accessed. The company says it shut down access, patched systems, and is strengthening defenses.",
+        "sourceUrl": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+        "facts": [
+          "DoorDash says unauthorized actors used AI tools to access user data.",
+          "Phone numbers, emails, home addresses, and other customer data were accessed.",
+          "DoorDash says the information was stolen between October 22nd and November 25th.",
+          "No government IDs, bank accounts, credit cards, or passwords were accessed.",
+          "The company says it shut down access, patched systems, and is strengthening defenses."
+        ],
+        "suggestions": [
+          "How did AI tools help unauthorized actors access the data?",
+          "What types of customer data were exposed in the breach?",
+          "What steps did DoorDash say it took after the breach?"
+        ],
+        "density": 0.358,
+        "quiz": {
+          "question": "Which type of information was not accessed in the DoorDash breach?",
+          "choices": [
+            "Passwords",
+            "Phone numbers",
+            "Home addresses",
+            "Emails"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-1994-jeep-cherokee-gets-ai-control-with-multiple",
+      "title": "1994 Jeep Cherokee gets AI control with multiple models",
+      "topic": "AI Car Mod",
+      "summary": "Muhammed Zulali says ChatGPT can start the car, run the wipers, and activate eco-mode. A 32-year-old Jeep is now piloted by multiple AI models.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/1994-jeep-cherokee-gets-ai-control-with-multiple.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/1994-jeep-cherokee-gets-ai-control-with-multiple.jpg",
+      "durationSec": 38,
+      "source": {
+        "name": "AI News Hub (aienews.org)",
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more"
+      },
+      "date": "2026-12-04",
+      "burnedCaptions": true,
+      "channel": "chatbot-wars",
+      "format": "explainer",
+      "storyKey": "cherokee|jeep",
+      "contextPack": {
+        "script": "Upgraded. A 1994 Jeep Cherokee now runs more of itself with AI. A 32-year-old Jeep is now piloted by multiple AI models. Muhammed Zulali says ChatGPT can start the car, run the wipers, and activate eco-mode. He first used Anthropic's Claude to get it through California's emissions test, then switched back to ChatGPT. The Jeep now uses an ESP-32 and a central computer to control windows, lights, and fuel tracking. A phone hotspot, sensors, and an always-on MCP let any AI see the car's output, with private keys limiting access.",
+        "sourceUrl": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
+        "facts": [
+          "A 1994 Jeep Cherokee now runs more of itself with AI.",
+          "Muhammed Zulali says ChatGPT can start the car, run the wipers, and activate eco-mode.",
+          "He first used Anthropic's Claude to get the Jeep through California's emissions test, then switched back to ChatGPT.",
+          "The Jeep uses an ESP-32 and a central computer to control windows, lights, and fuel tracking.",
+          "A phone hotspot, sensors, and an always-on MCP let any AI see the car's output, with private keys limiting access."
+        ],
+        "suggestions": [
+          "How can ChatGPT control a Jeep's wipers and lights?",
+          "Why did the builder use Claude first and then switch back to ChatGPT?",
+          "What role do the ESP-32, sensors, and MCP play in the Jeep?"
+        ],
+        "density": 0.46,
+        "quiz": {
+          "question": "Which AI model was first used to help the Jeep pass California's emissions test?",
+          "choices": [
+            "Claude",
+            "ChatGPT",
+            "Gemini",
+            "Llama"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-infisical-is-an-open-source-platform-for-secrets",
+      "title": "Infisical is an open-source platform for secrets and AI agent access",
+      "topic": "AI Security",
+      "summary": "It’s the open-source security infrastructure platform teams use for secrets, certificates, privileged access management, and AI agent access. One repo covers secrets, certificates, access, and AI agents.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/infisical-is-an-open-source-platform-for-secrets.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/infisical-is-an-open-source-platform-for-secrets.jpg",
+      "durationSec": 43,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/Infisical/infisical"
+      },
+      "date": "2026-12-04",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Trust. Infisical secures secrets, certificates, access, and AI Agents in one platform. One repo covers secrets, certificates, access, and AI agents. It’s the open-source security infrastructure platform teams use for secrets, certificates, privileged access management, and AI agent access. The repo is written in TypeScript, and it has 31,122 stars on GitHub, with 102 stars today on GitHub Trending. The README says you can scan for 140+ secret types, block commits, and run Infisical locally with Git and Docker. A Show HN post titled Infisical – open-source secret management platform has 131 points.",
+        "sourceUrl": "https://github.com/Infisical/infisical",
+        "facts": [
+          "Infisical is an open-source security infrastructure platform for secrets, certificates, privileged access management, and AI agent access.",
+          "The repository is written in TypeScript.",
+          "The GitHub repo has 31,122 stars and 102 stars today on GitHub Trending.",
+          "The README says you can scan for 140+ secret types, block commits, and run Infisical locally with Git and Docker.",
+          "A Show HN post titled \"Infisical – open-source secret management platform\" has 131 points."
+        ],
+        "suggestions": [
+          "What can Infisical scan for in code?",
+          "How do you run Infisical locally?",
+          "What does Infisical cover besides secrets?"
+        ],
+        "density": 0.56,
+        "quiz": {
+          "question": "What does the README say Infisical can scan for?",
+          "choices": [
+            "140+ secret types",
+            "140+ certificate types",
+            "140+ AI agent types",
+            "140+ access keys"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-openai-slapped-with-a-human-rights-complaint-ove",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "topic": "AI Policy",
+      "summary": "ClientEarth and Leitmotiv say OpenAI is failing to prevent human rights harms from climate change. A UN complaint could fuel future climate litigation.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/openai-slapped-with-a-human-rights-complaint-ove.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/openai-slapped-with-a-human-rights-complaint-ove.jpg",
+      "durationSec": 32,
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+      },
+      "date": "2026-12-03",
+      "burnedCaptions": true,
+      "channel": "drama",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Climate. OpenAI now faces a United Nations human rights complaint. A UN complaint could fuel future climate litigation. ClientEarth and Leitmotiv say OpenAI is failing to prevent human rights harms from climate change. They argue more data center capacity through the end of the decade could add pollution like Ireland and Norway combined. The complaint won’t force OpenAI into court, but it could prompt a human rights investigation. That could help future lawsuits and push more transparency on AI energy use.",
+        "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+        "facts": [
+          "OpenAI now faces a United Nations human rights complaint.",
+          "ClientEarth and Leitmotiv say OpenAI is failing to prevent human rights harms from climate change.",
+          "They argue that more data center capacity through the end of the decade could add pollution like Ireland and Norway combined.",
+          "The complaint will not force OpenAI into court, but it could prompt a human rights investigation.",
+          "The complaint could help future lawsuits and push more transparency on AI energy use."
+        ],
+        "suggestions": [
+          "Why could a UN complaint matter for future climate lawsuits?",
+          "What are ClientEarth and Leitmotiv accusing OpenAI of failing to do?",
+          "How could this complaint push more transparency on AI energy use?"
+        ],
+        "density": 0.355,
+        "quiz": {
+          "question": "What could the UN complaint help prompt, according to the script?",
+          "choices": [
+            "A human rights investigation",
+            "An immediate court case against OpenAI",
+            "A ban on all AI data centers",
+            "A government order to shut down ChatGPT"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-personal-finance-in-claude",
+      "title": "Personal Finance in Claude",
+      "topic": "AI Finance",
+      "summary": "Personal Finance in Claude starts rolling out this week on the Pro, Max, and Ultra plans in the US. Claude helps you read your money, not manage it.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/personal-finance-in-claude.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/personal-finance-in-claude.jpg",
+      "durationSec": 40,
+      "source": {
+        "name": "Hacker News (AI, 100+ points)",
+        "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
+      },
+      "date": "2026-12-03",
+      "burnedCaptions": true,
+      "channel": "chatbot-wars",
+      "format": "explainer",
+      "storyKey": "finance|personal",
+      "contextPack": {
+        "script": "Beta. Claude can now answer money questions from connected accounts. Claude helps you read your money, not manage it. Personal Finance in Claude starts rolling out this week on the Pro, Max, and Ultra plans in the US. You securely connect bank and card accounts, then ask in your own words. Access is read-only, and Claude can’t move your money. Ask for balances, transactions, a weekly spending chart, or what’s left before payday. Claude explains new terms and can flag charges, fees, or a bill that’s crept up. Setup starts in the sidebar: open Personal Finance, connect one account, and ask one question. The hub’s chats aren’t used to train models.",
+        "sourceUrl": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+        "facts": [
+          "Claude can answer money questions from connected accounts in beta.",
+          "Personal Finance in Claude is rolling out this week on the Pro, Max, and Ultra plans in the US.",
+          "The feature is read-only, so Claude can’t move your money.",
+          "You can ask for balances, transactions, a weekly spending chart, or what’s left before payday.",
+          "The hub’s chats aren’t used to train models."
+        ],
+        "suggestions": [
+          "How does Claude keep connected accounts read-only?",
+          "What kinds of money questions can Claude answer?",
+          "Where do you start setting up Personal Finance in Claude?"
+        ],
+        "density": 0.3,
+        "quiz": {
+          "question": "What can Claude do with connected money accounts in this beta feature?",
+          "choices": [
+            "Answer money questions and show account information",
+            "Transfer money between accounts",
+            "Approve loans automatically",
+            "File taxes for you"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-p-e-w-heretic-training-free-language-model-modif",
+      "title": "p-e-w/heretic: Training-free language model modification",
+      "topic": "AI Model Modification",
+      "summary": "Heretic says it can remove censorship, reduce slop, and reduce sycophancy. A training-free tool for modifying LLM behavior on your own hardware.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/p-e-w-heretic-training-free-language-model-modif.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/p-e-w-heretic-training-free-language-model-modif.jpg",
+      "durationSec": 33,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/p-e-w/heretic"
+      },
+      "date": "2026-12-04",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Archived. This tool modifies language models without expensive training. A training-free tool for modifying LLM behavior on your own hardware. Heretic says it can remove censorship, reduce slop, and reduce sycophancy. It uses mathematical techniques plus scorer plugins to steer behavior from example prompts. You can run it on your hardware, and it supports on-the-fly 4-bit quantization. The repository says a fun thing someone built is a Show HN post titled Play SNES, gba, in your terminal, even in tmux.",
+        "sourceUrl": "https://github.com/p-e-w/heretic",
+        "facts": [
+          "Heretic is a training-free tool for modifying language models without expensive training.",
+          "It is meant to modify LLM behavior on your own hardware.",
+          "The tool says it can remove censorship, reduce slop, and reduce sycophancy.",
+          "It uses mathematical techniques plus scorer plugins to steer behavior from example prompts.",
+          "The repository says it supports on-the-fly 4-bit quantization."
+        ],
+        "suggestions": [
+          "How does Heretic change model behavior without training?",
+          "What are scorer plugins used for in Heretic?",
+          "What does on-the-fly 4-bit quantization do here?"
+        ],
+        "density": 0.465,
+        "quiz": {
+          "question": "What kind of tool is Heretic described as?",
+          "choices": [
+            "A training-free tool for modifying language models",
+            "A cloud service for retraining models from scratch",
+            "A chatbot app for consumer phones only",
+            "A dataset for fine-tuning LLMs"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-huang-explains-why-nvidia-banned-megaspeed-in-ju",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "topic": "AI Chips",
+      "summary": "Huang said Megaspeed resisted Nvidia’s effort to inspect its equipment. A June 2025 stop, plus unanswered questions.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/huang-explains-why-nvidia-banned-megaspeed-in-ju.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/huang-explains-why-nvidia-banned-megaspeed-in-ju.jpg",
+      "durationSec": 31,
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+      },
+      "date": "2026-12-03",
+      "burnedCaptions": true,
+      "channel": "drama",
+      "format": "explainer",
+      "storyKey": "huang|megaspeed",
+      "contextPack": {
+        "script": "BANNED. Nvidia cut off Megaspeed after resisting equipment checks. A June 2025 stop, plus unanswered questions. Huang said Megaspeed resisted Nvidia’s effort to inspect its equipment. He said Megaspeed receives computers made with Nvidia chips, and some sit boxed before deployment. That raised concerns about chip smuggling to China. Nvidia stopped supplying chips in June 2025. Huang said Tim Teter put Megaspeed on a no-ship list, and promised to investigate notice.",
+        "sourceUrl": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+        "facts": [
+          "Nvidia cut off Megaspeed after it resisted equipment checks.",
+          "Huang said Megaspeed resisted Nvidia’s effort to inspect its equipment.",
+          "Huang said Megaspeed receives computers made with Nvidia chips, and some sit boxed before deployment.",
+          "Nvidia stopped supplying chips in June 2025.",
+          "Huang said Tim Teter put Megaspeed on a no-ship list and promised to investigate notice."
+        ],
+        "suggestions": [
+          "Why did Nvidia think boxed computers were a problem?",
+          "What is a no-ship list in this context?",
+          "What unanswered questions did Nvidia still have after the June 2025 stop?"
+        ],
+        "density": 0.355,
+        "quiz": {
+          "question": "Why did Nvidia cut off Megaspeed?",
+          "choices": [
+            "Megaspeed resisted Nvidia’s equipment checks",
+            "Megaspeed refused to buy Nvidia chips",
+            "Megaspeed asked Nvidia to delay shipments until 2026",
+            "Megaspeed merged with a rival chip company"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-introducing-mid-conversation-instructions-in-the",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "topic": "AI Platform Update",
+      "summary": "Developers can change rules and tools in preview through the Interactions API. Mid-session updates stay cached, with earlier turns still auditable.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/introducing-mid-conversation-instructions-in-the.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/introducing-mid-conversation-instructions-in-the.jpg",
+      "durationSec": 36,
+      "source": {
+        "name": "Google AI (The Keyword)",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      },
+      "date": "2026-12-03",
+      "burnedCaptions": true,
+      "channel": "chatbot-wars",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Preview. Gemini API now updates system instructions and tools mid-conversation. Mid-session updates stay cached, with earlier turns still auditable. Developers can change rules and tools in preview through the Interactions API. That keeps the prompt cache intact, so agents adapt without re-reading the whole conversation. Use previous_interaction_id, then place system_input directly before user_input in the input array. Keep the top-level system_instruction unchanged, and use added_tools and removed_tools for function tools.",
+        "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "facts": [
+          "Gemini API can now update system instructions and tools mid-conversation.",
+          "Mid-session updates stay cached, and earlier turns remain auditable.",
+          "Developers can change rules and tools in preview through the Interactions API.",
+          "The prompt cache stays intact so agents can adapt without re-reading the whole conversation.",
+          "The API uses previous_interaction_id, with system_input placed directly before user_input, while top-level system_instruction stays unchanged."
+        ],
+        "suggestions": [
+          "How do mid-conversation updates work in the Interactions API?",
+          "What does it mean that earlier turns are still auditable?",
+          "How do added_tools and removed_tools change function tools?"
+        ],
+        "density": 0.496,
+        "quiz": {
+          "question": "What should developers use to change rules and tools in preview?",
+          "choices": [
+            "The Interactions API",
+            "The Chat Completions API",
+            "A separate training job",
+            "The top-level system_instruction"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-deeix-ai-cpui-native-desktop-apps-in-rust-render",
+      "title": "DEEIX-AI/cpui: Native desktop apps in Rust, rendered on the CPU",
+      "topic": "Rust UI",
+      "summary": "It’s a native UI framework for Rust desktop applications. The repository says it renders entirely on the CPU and needs no GPU. Native Rust UI, rendered on the CPU.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/deeix-ai-cpui-native-desktop-apps-in-rust-render.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/deeix-ai-cpui-native-desktop-apps-in-rust-render.jpg",
+      "durationSec": 46,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/DEEIX-AI/cpui"
+      },
+      "date": "2026-12-04",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "storyKey": "cpu|deeix-ai|native|rust",
+      "contextPack": {
+        "script": "Fast. CPUI brings native desktop apps in Rust to the CPU. Native Rust UI, rendered on the CPU. It’s a native UI framework for Rust desktop applications. The repository says it renders entirely on the CPU and needs no GPU. An idle 800×600 window uses 27 MB of memory. The hello example builds to a 2 MB executable and opens within 100 ms on macOS. A full 800×600 frame takes about 0.1 ms. Scrolling a 100,000-row list takes about 0.2 ms per frame. Try it for desktop apps with native windows, input methods, clipboard, file dialogs, accessibility, and 40+ UI widgets.",
+        "sourceUrl": "https://github.com/DEEIX-AI/cpui",
+        "facts": [
+          "CPUI is a native UI framework for Rust desktop applications rendered entirely on the CPU.",
+          "The repository says it needs no GPU.",
+          "An idle 800×600 window uses 27 MB of memory.",
+          "The hello example builds to a 2 MB executable and opens within 100 ms on macOS.",
+          "A full 800×600 frame takes about 0.1 ms, and scrolling a 100,000-row list takes about 0.2 ms per frame."
+        ],
+        "suggestions": [
+          "How does a CPU-rendered UI framework work without a GPU?",
+          "Why does CPUI emphasize native desktop features like file dialogs and accessibility?",
+          "What does the 2 MB hello example show about CPUI's startup size?"
+        ],
+        "density": 0.409,
+        "quiz": {
+          "question": "What does the repository say CPUI needs for rendering?",
+          "choices": [
+            "No GPU",
+            "A dedicated GPU",
+            "A web browser",
+            "A separate rendering server"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-codex-retires-gpt-5-6-sol-and-terra-for-most-use",
+      "title": "Codex retires GPT-5.6 Sol and Terra for most users",
+      "topic": "Codex Update",
+      "summary": "Existing threads keep working for now. A practical Codex update for users and administrators.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/codex-retires-gpt-5-6-sol-and-terra-for-most-use.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/codex-retires-gpt-5-6-sol-and-terra-for-most-use.jpg",
+      "durationSec": 31,
+      "source": {
+        "name": "OpenAI Codex changelog",
+        "url": "https://developers.openai.com/codex/changelog#2026-12-02"
+      },
+      "date": "2026-12-02",
+      "burnedCaptions": true,
+      "channel": "chatbot-wars",
+      "format": "explainer",
+      "storyKey": "gpt-5.6|sol|terra",
+      "contextPack": {
+        "script": "Upgrade. Codex is retiring GPT-5.6 Sol and Terra for most users. A practical Codex update for users and administrators. Existing threads keep working for now. Starting December 23, affected threads automatically switch on your next message. Codex also adds new status-line alignment, Markdown rendering, and MCP connection sharing by default. Administrators can block daemon updates, and Codex now discovers OAuth endpoints automatically.",
+        "sourceUrl": "https://developers.openai.com/codex/changelog#2026-12-02",
+        "facts": [
+          "Codex is retiring GPT-5.6 Sol and Terra for most users.",
+          "Existing threads keep working for now.",
+          "Starting December 23, affected threads automatically switch on the next message.",
+          "Codex now adds status-line alignment, Markdown rendering, and MCP connection sharing by default.",
+          "Administrators can block daemon updates, and Codex now discovers OAuth endpoints automatically."
+        ],
+        "suggestions": [
+          "What happens to affected Codex threads after December 23?",
+          "Which new features are now enabled by default in Codex?",
+          "What can administrators block in this Codex update?"
+        ],
+        "density": 0.466,
+        "quiz": {
+          "question": "What happens to affected threads starting December 23?",
+          "choices": [
+            "They automatically switch on the next message",
+            "They are deleted immediately",
+            "They stop working entirely",
+            "They switch only after manual approval"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-finiteloop-truss-truss-is-a-programming-language",
+      "title": "finiteloop/truss: Truss is a programming language designed for agent-written software",
+      "topic": "AI Developer Tooling",
+      "summary": "It aims to make software more reliable, secure, and performant by using AI agents. Truss pushes formal verification into agent-written code.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/finiteloop-truss-truss-is-a-programming-language.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/finiteloop-truss-truss-is-a-programming-language.jpg",
+      "durationSec": 32,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/finiteloop/truss"
+      },
+      "date": "2026-12-04",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Provable. Truss is a programming language for agent-written software. Truss pushes formal verification into agent-written code. It aims to make software more reliable, secure, and performant by using AI agents. GitHub lists Rust as its primary language, with 805 stars on GitHub. A contract can specify data structures, functions, and formally verified behaviors. The README’s example shows a package that replaces one element in a slice of UInt64 words.",
+        "sourceUrl": "https://github.com/finiteloop/truss",
+        "facts": [
+          "Truss is a programming language for agent-written software.",
+          "Truss pushes formal verification into agent-written code.",
+          "It aims to make software more reliable, secure, and performant by using AI agents.",
+          "GitHub lists Rust as its primary language, with 805 stars on GitHub.",
+          "A contract can specify data structures, functions, and formally verified behaviors."
+        ],
+        "suggestions": [
+          "How does Truss use contracts to verify code?",
+          "What does the README example package do?",
+          "Why is formal verification useful for agent-written software?"
+        ],
+        "density": 0.404,
+        "quiz": {
+          "question": "What does Truss aim to make software by using AI agents?",
+          "choices": [
+            "More reliable, secure, and performant",
+            "Faster to compile, smaller, and cheaper",
+            "Fully handwritten, simpler, and older",
+            "Only web-based and cloud-hosted"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
       "id": "gen-ai-pentest-tool-used-to-breach-isp-s-linux-serve",
       "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
       "topic": "AI Cybersecurity",
