@@ -2,6 +2,95 @@
   "version": 1,
   "items": [
     {
+      "id": "gen-niko1221-strata-one-click-local-ai-on-consumer-h",
+      "title": "Niko1221/Strata: one-click local AI on consumer hardware",
+      "topic": "AI Tooling",
+      "summary": "It’s a C++ inference engine for Windows, Linux, Mac, Intel, AMD, Nvidia, and Apple hardware. Run powerful AI on your own computer.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/niko1221-strata-one-click-local-ai-on-consumer-h.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/niko1221-strata-one-click-local-ai-on-consumer-h.jpg",
+      "durationSec": 36,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/Niko1221/Strata"
+      },
+      "date": "2026-12-05",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "storyKey": "niko1221|strata",
+      "contextPack": {
+        "script": "Local. Strata runs big AI models on consumer hardware, with one-click installs. Run powerful AI on your own computer. It’s a C++ inference engine for Windows, Linux, Mac, Intel, AMD, Nvidia, and Apple hardware. The repository has 51,543 stars and gained 787 stars today on GitHub Trending. The README says you can chat, code, and work with images locally, with no account needed. One Show HN post says Strata is an expressive semantic layer that can say no to your LLM.",
+        "sourceUrl": "https://github.com/Niko1221/Strata",
+        "facts": [
+          "Strata runs big AI models on consumer hardware with one-click installs.",
+          "It is a C++ inference engine for Windows, Linux, Mac, Intel, AMD, Nvidia, and Apple hardware.",
+          "The repository has 51,543 stars and gained 787 stars today on GitHub Trending.",
+          "The README says you can chat, code, and work with images locally with no account needed.",
+          "One Show HN post says Strata is an expressive semantic layer that can say no to your LLM."
+        ],
+        "suggestions": [
+          "How does Strata run big AI models locally on consumer hardware?",
+          "What does the README say you can do with Strata without an account?",
+          "What does the Show HN post mean by a semantic layer that can say no to your LLM?"
+        ],
+        "density": 0.501,
+        "quiz": {
+          "question": "According to the script, what can you do locally with Strata?",
+          "choices": [
+            "Chat, code, and work with images",
+            "Only generate audio files",
+            "Only train models in the cloud",
+            "Use it only with an account"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-wrong-nebula-forma-pure-rust-headless-blender-re",
+      "title": "wrong-nebula/forma: pure-Rust headless Blender rewrite for AI agents",
+      "topic": "AI Agents",
+      "summary": "Forma is a pure-Rust 3D modeling engine, CLI, and MCP server. Compact 3D tooling for agents, with CLI, MCP, and rendering.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/wrong-nebula-forma-pure-rust-headless-blender-re.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/wrong-nebula-forma-pure-rust-headless-blender-re.jpg",
+      "durationSec": 39,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/wrong-nebula/forma"
+      },
+      "date": "2026-12-05",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "contextPack": {
+        "script": "REWRITE. Rust engine replaces headless Blender for AI agents. Compact 3D tooling for agents, with CLI, MCP, and rendering. Forma is a pure-Rust 3D modeling engine, CLI, and MCP server. The README says it swaps Blender’s 953 MB desktop stack for a pipe language and semantic selectors. It includes a zero-GPU studio renderer, plus .glb, .obj, .stl, .3mf, .step, .svg, .png, and .blend support. The showcase lists Show HN: Forma, with 291 points.",
+        "sourceUrl": "https://github.com/wrong-nebula/forma",
+        "facts": [
+          "Forma is described as a pure-Rust 3D modeling engine, CLI, and MCP server.",
+          "The script says it replaces headless Blender for AI agents.",
+          "The README says it swaps Blender’s 953 MB desktop stack for a pipe language and semantic selectors.",
+          "It includes a zero-GPU studio renderer and support for .glb, .obj, .stl, .3mf, .step, .svg, .png, and .blend files.",
+          "The showcase lists Show HN: Forma with 291 points."
+        ],
+        "suggestions": [
+          "How does Forma differ from headless Blender for AI agents?",
+          "What file formats can Forma work with?",
+          "What does the script mean by a pipe language and semantic selectors?"
+        ],
+        "density": 0.536,
+        "quiz": {
+          "question": "What does the README say Forma swaps Blender’s desktop stack for?",
+          "choices": [
+            "A pipe language and semantic selectors",
+            "A cloud-only GPU cluster",
+            "A Python-first desktop plugin",
+            "A video-only rendering pipeline"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
       "id": "gen-ainews-anthropic-joins-openai-and-mai-to-shows-i",
       "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
       "topic": "Pretraining Loss",
