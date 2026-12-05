@@ -2,6 +2,50 @@
   "version": 1,
   "items": [
     {
+      "id": "gen-anthropic-s-bombshell-cryptography-breakthrough",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "topic": "AI Cryptography",
+      "summary": "Anthropic published new breakthroughs in lattice cryptography, with implications for post-quantum security. For now, the breakthrough is theoretical, not a security emergency.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/anthropic-s-bombshell-cryptography-breakthrough.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/anthropic-s-bombshell-cryptography-breakthrough.jpg",
+      "durationSec": 36,
+      "source": {
+        "name": "MIT Technology Review AI",
+        "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+      },
+      "date": "2026-12-01",
+      "burnedCaptions": true,
+      "channel": "drama",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Relieved. Anthropic’s new cryptography breakthrough sounds scary, but it’s not a real-world threat yet. For now, the breakthrough is theoretical, not a security emergency. Anthropic published new breakthroughs in lattice cryptography, with implications for post-quantum security. The algorithm speeds up some math behind ML-KEM and ML-DSA, but only for very large key sizes. Anthropic says there are no practical, real-world consequences for today’s security systems. A 21-expert panel says the new attack is far from practical, and quantum computers are still a long way off.",
+        "sourceUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+        "facts": [
+          "Anthropic’s new cryptography breakthrough is theoretical, not a real-world security emergency yet.",
+          "The company published new breakthroughs in lattice cryptography with implications for post-quantum security.",
+          "The algorithm speeds up some math behind ML-KEM and ML-DSA, but only for very large key sizes.",
+          "Anthropic says there are no practical, real-world consequences for today’s security systems.",
+          "A 21-expert panel says the new attack is far from practical, and quantum computers are still a long way off."
+        ],
+        "suggestions": [
+          "What is lattice cryptography?",
+          "Why does the breakthrough matter for post-quantum security?",
+          "Why do experts say the attack is not practical yet?"
+        ],
+        "density": 0.376,
+        "quiz": {
+          "question": "According to the script, what kind of threat is Anthropic’s cryptography breakthrough right now?",
+          "choices": [
+            "A theoretical issue, not a real-world security emergency",
+            "A confirmed breach affecting today’s security systems",
+            "A practical attack that already breaks post-quantum encryption",
+            "A hardware failure in current quantum computers"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
       "id": "gen-niko1221-strata-one-click-local-ai-on-consumer-h",
       "title": "Niko1221/Strata: one-click local AI on consumer hardware",
       "topic": "AI Tooling",
