@@ -2,6 +2,229 @@
   "version": 1,
   "items": [
     {
+      "id": "gen-jundot-omlx-llm-inference-server-for-apple-silic",
+      "title": "jundot/omlx: LLM inference server for Apple Silicon",
+      "topic": "Repo Radar",
+      "summary": "It promises continuous batching and tiered KV caching for Apple Silicon. A polished local server for Apple Silicon users.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/jundot-omlx-llm-inference-server-for-apple-silic.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/jundot-omlx-llm-inference-server-for-apple-silic.jpg",
+      "durationSec": 36,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/jundot/omlx"
+      },
+      "date": "2026-12-06",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Spotted. oMLX turns Mac LLM serving into a menu bar app. A polished local server for Apple Silicon users. It promises continuous batching and tiered KV caching for Apple Silicon. The repo has 24,623 stars, and it gained 307 stars today on GitHub Trending. It runs on macOS 15.0+ with Python 3.11–3.13, and the app can install a CLI shim. A Show HN post titled Ippon – run decision models on Mac GPUs and Neural Accelerators shows nearby maker interest.",
+        "sourceUrl": "https://github.com/jundot/omlx",
+        "facts": [
+          "oMLX turns Mac LLM serving into a menu bar app.",
+          "It is described as a polished local server for Apple Silicon users.",
+          "It promises continuous batching and tiered KV caching for Apple Silicon.",
+          "The repo has 24,623 stars and gained 307 stars today on GitHub Trending.",
+          "It runs on macOS 15.0+ with Python 3.11–3.13, and the app can install a CLI shim."
+        ],
+        "suggestions": [
+          "What do continuous batching and tiered KV caching do for local LLM serving?",
+          "Why is oMLX specifically aimed at Apple Silicon users?",
+          "What is the CLI shim used for in the app?"
+        ],
+        "density": 0.49,
+        "quiz": {
+          "question": "What operating system and Python versions does oMLX run on?",
+          "choices": [
+            "macOS 15.0+ with Python 3.11–3.13",
+            "macOS 14.0+ with Python 3.9–3.12",
+            "Windows 11 with Python 3.10–3.13",
+            "Linux with Python 3.11–3.13"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-rindig-icm-architect-brings-icm-workspace-design",
+      "title": "RinDig/icm-architect brings ICM workspace design to GitHub",
+      "topic": "Repo Radar",
+      "summary": "It’s RinDig/icm-architect, a Python project with 6,722 stars and 2,810 stars today on GitHub Trending. Plain folders, markdown, and checks guide the work.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/rindig-icm-architect-brings-icm-workspace-design.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/rindig-icm-architect-brings-icm-workspace-design.jpg",
+      "durationSec": 41,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/RinDig/icm-architect"
+      },
+      "date": "2026-12-06",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "storyKey": "icm|rindig",
+      "contextPack": {
+        "script": "Workspace. This GitHub repo turns messy ideas into structured agent folders. Plain folders, markdown, and checks guide the work. It’s RinDig/icm-architect, a Python project with 6,722 stars and 2,810 stars today on GitHub Trending. The README says it designs any process, idea, or problem into an ICM workspace, or restructures an existing folder. It follows the open Agent Skills format, so it works in agents that read SKILL.md and in any model you hand the folder to. Try it for building a workspace for X, or for restructuring an existing folder, repo, or vault into one.",
+        "sourceUrl": "https://github.com/RinDig/icm-architect",
+        "facts": [
+          "The GitHub repo turns messy ideas into structured agent folders.",
+          "It uses plain folders, markdown, and checks to guide the work.",
+          "RinDig/icm-architect is a Python project with 6,722 stars and 2,810 stars today on GitHub Trending.",
+          "The README says it can design any process, idea, or problem into an ICM workspace or restructure an existing folder.",
+          "It follows the open Agent Skills format and works in agents that read SKILL.md."
+        ],
+        "suggestions": [
+          "How does ICM workspace design turn an idea into a folder structure?",
+          "What is the open Agent Skills format used by this repo?",
+          "How can this tool restructure an existing repo or vault?"
+        ],
+        "density": 0.429,
+        "quiz": {
+          "question": "According to the script, what can RinDig/icm-architect do?",
+          "choices": [
+            "Design any process, idea, or problem into an ICM workspace",
+            "Train a large language model from scratch",
+            "Create video clips from GitHub issues",
+            "Replace SKILL.md with a binary file"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-unslothai-unsloth-local-ui-to-run-and-train-llms",
+      "title": "unslothai/unsloth: Local UI to run and train LLMs",
+      "topic": "AI Tooling",
+      "summary": "It supports LLMs and diffusion models, plus GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, and Gemma 4. A desktop model runner with training and deployment features.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/unslothai-unsloth-local-ui-to-run-and-train-llms.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/unslothai-unsloth-local-ui-to-run-and-train-llms.jpg",
+      "durationSec": 40,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/unslothai/unsloth"
+      },
+      "date": "2026-12-06",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "storyKey": "local|ui",
+      "contextPack": {
+        "script": "Trending. Unsloth is a local app to run and train models. A desktop model runner with training and deployment features. It supports LLMs and diffusion models, plus GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, and Gemma 4. The repo has 81,467 stars on GitHub, and it gained 476 stars today on GitHub Trending. The README says Unsloth is the first desktop app to run and train models. A Show HN post titled Show HN: Fine-Tuning Llama-3 for Psychology Question Answering Using Unsloth shows one use case.",
+        "sourceUrl": "https://github.com/unslothai/unsloth",
+        "facts": [
+          "Unsloth is a local app to run and train models.",
+          "It is described as a desktop model runner with training and deployment features.",
+          "It supports LLMs and diffusion models, plus GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, and Gemma 4.",
+          "The repo has 81,467 stars on GitHub and gained 476 stars today on GitHub Trending.",
+          "The README says Unsloth is the first desktop app to run and train models."
+        ],
+        "suggestions": [
+          "What can Unsloth do on a desktop?",
+          "Which model types does Unsloth support?",
+          "What use case was shown in the Show HN post?"
+        ],
+        "density": 0.547,
+        "quiz": {
+          "question": "What does the README say Unsloth is?",
+          "choices": [
+            "The first desktop app to run and train models",
+            "A cloud service for hosting chatbots",
+            "A web app for image editing only",
+            "A browser extension for coding"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-openai-mcpfs-mcp-filesystem-tools",
+      "title": "openai/mcpfs: MCP Filesystem Tools",
+      "topic": "Repo Radar",
+      "summary": "It exposes one or more MCP servers as a filesystem, using Linux FUSE or virtio-fs. A developer demo for browsing MCP servers like files.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/openai-mcpfs-mcp-filesystem-tools.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/openai-mcpfs-mcp-filesystem-tools.jpg",
+      "durationSec": 37,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/openai/mcpfs"
+      },
+      "date": "2026-12-06",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "storyKey": "filesystem|tools",
+      "contextPack": {
+        "script": "Mounted. mcpfs turns MCP servers into a read-only filesystem. A developer demo for browsing MCP servers like files. It exposes one or more MCP servers as a filesystem, using Linux FUSE or virtio-fs. The repository is written in Rust and has 2,255 stars on GitHub. Open resource and skill files with normal Unix tools, or run tools as shell commands. The README’s Examples section says the single-server demo mounts a bundled Python fixture, reads a resource and a skill, invokes a tool, and unmounts on exit.",
+        "sourceUrl": "https://github.com/openai/mcpfs",
+        "facts": [
+          "mcpfs turns MCP servers into a read-only filesystem.",
+          "It is described as a developer demo for browsing MCP servers like files.",
+          "It exposes one or more MCP servers as a filesystem using Linux FUSE or virtio-fs.",
+          "The repository is written in Rust and has 2,255 stars on GitHub.",
+          "The README’s Examples section says the single-server demo mounts a bundled Python fixture, reads a resource and a skill, invokes a tool, and unmounts on exit."
+        ],
+        "suggestions": [
+          "How does mcpfs make MCP servers look like files?",
+          "What do the README examples show the single-server demo doing?",
+          "Why does the script mention Linux FUSE or virtio-fs?"
+        ],
+        "density": 0.39,
+        "quiz": {
+          "question": "What does mcpfs turn MCP servers into?",
+          "choices": [
+            "A read-only filesystem",
+            "A cloud database",
+            "A web browser extension",
+            "A video streaming service"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-okimesem1983-blender-ai-mcp-addon-brings-ai-assi",
+      "title": "okimesem1983/blender-ai-mcp-addon brings AI assistant tools to Blender",
+      "topic": "AI Assistant",
+      "summary": "It’s a Blender AI assistant and MCP server for visual chat, scene tools, and multi-agent workflows. A Blender add-on for AI chat, scene edits, and workflows.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/okimesem1983-blender-ai-mcp-addon-brings-ai-assi.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/okimesem1983-blender-ai-mcp-addon-brings-ai-assi.jpg",
+      "durationSec": 39,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+      },
+      "date": "2026-12-06",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Blender. This repo puts AI models inside scene editing and workflow tools. A Blender add-on for AI chat, scene edits, and workflows. It’s a Blender AI assistant and MCP server for visual chat, scene tools, and multi-agent workflows. The repository has 1,381 stars and works with ChatGPT/GPT, Claude, Gemini, Ollama, and OpenCode. You can inspect a scene, build objects, edit materials, find assets, and prepare an export. Try it for a product-display scene: the README says to add a pedestal, a camera, and three lights.",
+        "sourceUrl": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+        "facts": [
+          "The repo adds AI assistant tools inside Blender for scene editing and workflows.",
+          "It is described as a Blender add-on for AI chat, scene edits, and workflows.",
+          "The repository is also called an AI assistant and MCP server for visual chat, scene tools, and multi-agent workflows.",
+          "It works with ChatGPT/GPT, Claude, Gemini, Ollama, and OpenCode.",
+          "The README example says to create a product-display scene with a pedestal, a camera, and three lights."
+        ],
+        "suggestions": [
+          "How does an MCP server help Blender workflows?",
+          "What kinds of scene edits can this add-on make?",
+          "Which AI tools can you connect to it?"
+        ],
+        "density": 0.508,
+        "quiz": {
+          "question": "According to the script, which setup is suggested for the product-display scene?",
+          "choices": [
+            "A pedestal, a camera, and three lights",
+            "A cube, a spotlight, and two cameras",
+            "A pedestal, a character model, and five lights",
+            "A camera, an HDRI, and four materials"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
       "id": "gen-anthropic-s-bombshell-cryptography-breakthrough",
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
       "topic": "AI Cryptography",
