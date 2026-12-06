@@ -2,6 +2,51 @@
   "version": 1,
   "items": [
     {
+      "id": "gen-fbi-warns-ai-is-helping-hackers-automate-attacks",
+      "title": "FBI warns AI is helping hackers automate attacks on US targets",
+      "topic": "AI Cyberattacks",
+      "summary": "The bureau says AI tools can probe systems and steal data faster than humans. AI is making intrusions faster, broader, and harder to track.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/fbi-warns-ai-is-helping-hackers-automate-attacks.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/fbi-warns-ai-is-helping-hackers-automate-attacks.jpg",
+      "durationSec": 34,
+      "source": {
+        "name": "AI News Hub (aienews.org)",
+        "url": "https://www.thehindubusinessline.com/info-tech/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets/article71783090.ece"
+      },
+      "date": "2026-12-06",
+      "burnedCaptions": true,
+      "channel": "drama",
+      "format": "explainer",
+      "storyKey": "fbi|us",
+      "contextPack": {
+        "script": "Warned. The FBI says hackers are using AI to speed up cyberattacks on US targets. AI is making intrusions faster, broader, and harder to track. The bureau says AI tools can probe systems and steal data faster than humans. Those campaigns have hit critical infrastructure, government, and law enforcement since at least October. The FBI also warns about exposed services, portals, and cloud systems as entry points. The full extent is unclear, and US agencies have not confirmed suspected Chinese involvement.",
+        "sourceUrl": "https://www.thehindubusinessline.com/info-tech/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets/article71783090.ece",
+        "facts": [
+          "The FBI says hackers are using AI to speed up cyberattacks on US targets.",
+          "AI is making intrusions faster, broader, and harder to track.",
+          "The bureau says AI tools can probe systems and steal data faster than humans.",
+          "Those campaigns have hit critical infrastructure, government, and law enforcement since at least October.",
+          "The FBI warns about exposed services, portals, and cloud systems as entry points."
+        ],
+        "suggestions": [
+          "How is AI making cyberattacks harder to track?",
+          "Which kinds of US targets have been hit?",
+          "What entry points is the FBI warning about?"
+        ],
+        "density": 0.358,
+        "quiz": {
+          "question": "According to the script, what can AI tools do faster than humans?",
+          "choices": [
+            "Probe systems and steal data",
+            "Build secure networks and stop hacks",
+            "Trace attackers across every server",
+            "Confirm Chinese involvement"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
       "id": "gen-jundot-omlx-llm-inference-server-for-apple-silic",
       "title": "jundot/omlx: LLM inference server for Apple Silicon",
       "topic": "Repo Radar",
