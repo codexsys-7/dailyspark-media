@@ -2,6 +2,184 @@
   "version": 1,
   "items": [
     {
+      "id": "gen-graph-memory-for-coding-agents-explained-with-a",
+      "title": "Graph Memory for Coding Agents, Explained With a Claude Code Plugin",
+      "topic": "AI Agents",
+      "summary": "claude-mem and relate-coding-memory both capture sessions with hooks and bring learned context into the next one. The graph keeps coding memory current across sessions.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/graph-memory-for-coding-agents-explained-with-a.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/graph-memory-for-coding-agents-explained-with-a.jpg",
+      "durationSec": 39,
+      "source": {
+        "name": "AI News Hub (aienews.org)",
+        "url": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/"
+      },
+      "date": "2026-12-07",
+      "burnedCaptions": true,
+      "channel": "chatbot-wars",
+      "format": "explainer",
+      "storyKey": "coding|explained|graph|plugin",
+      "contextPack": {
+        "script": "Memory. Coding agents start fresh, so context has to come back fast. The graph keeps coding memory current across sessions. claude-mem and relate-coding-memory both capture sessions with hooks and bring learned context into the next one. relate-coding-memory stores knowledge, not episodes: decisions, facts, gotchas, conventions, and what it takes to run the repository. It writes memories after turns that edited files or fixed failing commands, with at most two Claude Haiku calls. For recall, hooks add context when a session starts, before a file opens, or before a command runs. MCP tools answer questions.",
+        "sourceUrl": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/",
+        "facts": [
+          "Coding agents start fresh, so context has to come back fast.",
+          "The graph keeps coding memory current across sessions.",
+          "claude-mem and relate-coding-memory both capture sessions with hooks and bring learned context into the next one.",
+          "relate-coding-memory stores knowledge, not episodes: decisions, facts, gotchas, conventions, and what it takes to run the repository.",
+          "It writes memories after turns that edited files or fixed failing commands, with at most two Claude Haiku calls."
+        ],
+        "suggestions": [
+          "How do hooks add context at the start of a session?",
+          "What kinds of knowledge does relate-coding-memory store?",
+          "What do MCP tools do in this setup?"
+        ],
+        "density": 0.23,
+        "quiz": {
+          "question": "What does relate-coding-memory store, according to the script?",
+          "choices": [
+            "Knowledge such as decisions, facts, gotchas, conventions, and what it takes to run the repository",
+            "Full episode-by-episode session logs",
+            "Only code diffs from edited files",
+            "Random prompts for future coding turns"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-magnitude-open-source-inference-engine-for-every",
+      "title": "magnitude: Open source inference engine for everyday Macs and PCs",
+      "topic": "AI Inference Engine",
+      "summary": "It’s an open source inference engine from magnitudedev, written in Rust. Run powerful open models on hardware you already own.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/magnitude-open-source-inference-engine-for-every.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/magnitude-open-source-inference-engine-for-every.jpg",
+      "durationSec": 32,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/magnitudedev/magnitude"
+      },
+      "date": "2026-12-07",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "storyKey": "macs|pcs",
+      "contextPack": {
+        "script": "Spreads. Magnitude runs open models across GPU, RAM, and SSD. Run powerful open models on hardware you already own. It’s an open source inference engine from magnitudedev, written in Rust. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. Magnitude says one click connects it to Pi, OpenCode, Hermes, Codex, and more. A Show HN post titled Orders of Magnitude – guess quantities to the nearest power of ten shows a use case.",
+        "sourceUrl": "https://github.com/magnitudedev/magnitude",
+        "facts": [
+          "Magnitude runs open models across GPU, RAM, and SSD.",
+          "It lets you run powerful open models on hardware you already own.",
+          "It is an open source inference engine from magnitudedev, written in Rust.",
+          "It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "Magnitude says one click connects it to Pi, OpenCode, Hermes, Codex, and more."
+        ],
+        "suggestions": [
+          "How does Magnitude split work across GPU, RAM, and SSD?",
+          "Which types of hardware can Magnitude run on?",
+          "What tools can Magnitude connect to with one click?"
+        ],
+        "density": 0.402,
+        "quiz": {
+          "question": "Which hardware platforms does Magnitude work on?",
+          "choices": [
+            "Apple Silicon, NVIDIA, AMD, Intel, or just a CPU",
+            "Only Apple Silicon and NVIDIA",
+            "Only Intel CPUs",
+            "Cloud servers only"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-3-gemini-holiday-trends-and-prompts-to-try",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "topic": "AI Assistant Tips",
+      "summary": "People are asking Gemini for personalized gift ideas and detailed travel itineraries. Open the Gemini app to try these prompts yourself.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/3-gemini-holiday-trends-and-prompts-to-try.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/3-gemini-holiday-trends-and-prompts-to-try.jpg",
+      "durationSec": 29,
+      "source": {
+        "name": "Google Gemini blog",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+      },
+      "date": "2026-12-03",
+      "burnedCaptions": true,
+      "channel": "chatbot-wars",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Holidays. Gemini is seeing people use it to juggle shopping, travel, and cooking. Open the Gemini app to try these prompts yourself. People are asking Gemini for personalized gift ideas and detailed travel itineraries. The blog says people also use it for quick ingredient substitutions when cooking. Google looked at aggregate, de-identified Gemini app data from the past month. Try the prompts today to save time and reduce stress during the busy season.",
+        "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+        "facts": [
+          "Gemini is seeing people use it to juggle shopping, travel, and cooking.",
+          "People are asking Gemini for personalized gift ideas and detailed travel itineraries.",
+          "The blog says people also use Gemini for quick ingredient substitutions when cooking.",
+          "Google looked at aggregate, de-identified Gemini app data from the past month.",
+          "The script says the prompts can help save time and reduce stress during the busy season."
+        ],
+        "suggestions": [
+          "What kinds of gift ideas are people asking Gemini for?",
+          "How is Gemini being used for holiday travel planning?",
+          "What cooking help are people getting from Gemini?"
+        ],
+        "density": 0.293,
+        "quiz": {
+          "question": "According to the script, what do people use Gemini for when cooking?",
+          "choices": [
+            "Quick ingredient substitutions",
+            "Meal delivery tracking",
+            "Restaurant reservation booking",
+            "Baking timer reminders"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-wrong-nebula-sculta-pure-rust-headless-3d-modeli",
+      "title": "wrong-nebula/sculta: pure-Rust headless 3D modeling for AI agents",
+      "topic": "AI Tools",
+      "summary": "Sculta is a pure-Rust headless 3D polyhedral modeling engine built for AI agents. Compact 3D modeling, built for agents and multiple outputs.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/wrong-nebula-sculta-pure-rust-headless-3d-modeli.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/wrong-nebula-sculta-pure-rust-headless-3d-modeli.jpg",
+      "durationSec": 41,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/wrong-nebula/sculta"
+      },
+      "date": "2026-12-07",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Rewrite. This Rust repo packs headless 3D modeling into one binary. Compact 3D modeling, built for agents and multiple outputs. Sculta is a pure-Rust headless 3D polyhedral modeling engine built for AI agents. It replaces headless Blender’s mesh modeling, boolean, and studio-preview workflow with a compact declarative pipe language. The repo says it has 12,245 stars, and it was created on 2026-12-02. Try it for CLI, WASM, or MCP server use, plus .glb, .obj, .stl, .svg, .png, and .blend export.",
+        "sourceUrl": "https://github.com/wrong-nebula/sculta",
+        "facts": [
+          "Sculta is a pure-Rust headless 3D polyhedral modeling engine built for AI agents.",
+          "It packs headless 3D modeling into one binary.",
+          "It replaces headless Blender’s mesh modeling, boolean, and studio-preview workflow with a compact declarative pipe language.",
+          "The repo says it has 12,245 stars and was created on 2026-12-02.",
+          "It can be used for CLI, WASM, or MCP server use and supports .glb, .obj, .stl, .svg, .png, and .blend export."
+        ],
+        "suggestions": [
+          "How does Sculta’s declarative pipe language differ from headless Blender workflows?",
+          "What kinds of outputs can Sculta export?",
+          "Why is Sculta described as useful for AI agents?"
+        ],
+        "density": 0.597,
+        "quiz": {
+          "question": "What kind of engine is Sculta described as in the script?",
+          "choices": [
+            "A pure-Rust headless 3D polyhedral modeling engine",
+            "A GPU game engine for real-time rendering",
+            "A Python-based image editing toolkit",
+            "A cloud database for 3D assets"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
       "id": "gen-pangram-ceo-says-we-should-not-pretend-its-ai-de",
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "topic": "AI Detection",
