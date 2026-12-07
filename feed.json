@@ -2,6 +2,138 @@
   "version": 1,
   "items": [
     {
+      "id": "gen-pangram-ceo-says-we-should-not-pretend-its-ai-de",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "topic": "AI Detection",
+      "summary": "Max Spero says Pangram is highly confident non-AI writing scores 100% human. Pangram wants feedback as it works to improve mixed text.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/pangram-ceo-says-we-should-not-pretend-its-ai-de.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/pangram-ceo-says-we-should-not-pretend-its-ai-de.jpg",
+      "durationSec": 32,
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+      },
+      "date": "2026-12-06",
+      "burnedCaptions": true,
+      "channel": "drama",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Not infallible. Pangram’s CEO says the detector can get mixed text wrong. Pangram wants feedback as it works to improve mixed text. Max Spero says Pangram is highly confident non-AI writing scores 100% human. He also says fully AI-generated text may not always get a 100% AI score. Spero says mixed text is Pangram’s current biggest focus, and errors can happen. The warning lands as Pangram gains wider use, after Substack added an integration this summer.",
+        "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+        "facts": [
+          "Pangram’s CEO says the detector can get mixed text wrong.",
+          "Pangram wants feedback as it works to improve mixed text.",
+          "Max Spero says Pangram is highly confident non-AI writing scores 100% human.",
+          "He also says fully AI-generated text may not always get a 100% AI score.",
+          "Spero says mixed text is Pangram’s current biggest focus, and errors can happen."
+        ],
+        "suggestions": [
+          "Why does Pangram say mixed text is its biggest focus?",
+          "What kinds of mistakes can Pangram’s detector make?",
+          "How did the Substack integration relate to Pangram’s wider use?"
+        ],
+        "density": 0.234,
+        "quiz": {
+          "question": "What does Pangram’s CEO say the detector can get wrong?",
+          "choices": [
+            "Mixed text",
+            "Only non-AI writing",
+            "Substack posts",
+            "All fully AI-generated text"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-capcut-expands-ai-video-editing-with-natural-lan",
+      "title": "CapCut expands AI video editing with natural-language instructions",
+      "topic": "AI Video Editing",
+      "summary": "Software Experts recognized CapCut for AI-powered video editing and natural-language instructions. Natural-language editing is coming to CapCut in ChatGPT desktop.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/capcut-expands-ai-video-editing-with-natural-lan.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/capcut-expands-ai-video-editing-with-natural-lan.jpg",
+      "durationSec": 40,
+      "source": {
+        "name": "The Frontier Wire: AI News",
+        "url": "https://www.prnewswire.com/news-releases/chatgpt-video-editor-2026-capcut-named-a-top-choice-for-generating-and-refining-videos-through-natural-language-instructions-by-software-experts-302958560.html"
+      },
+      "date": "2026-12-06",
+      "burnedCaptions": true,
+      "channel": "chatbot-wars",
+      "format": "explainer",
+      "contextPack": {
+        "script": "REFINED. CapCut is adding natural-language editing to ChatGPT desktop. Natural-language editing is coming to CapCut in ChatGPT desktop. Software Experts recognized CapCut for AI-powered video editing and natural-language instructions. At CapCut World in Los Angeles, CapCut announced plans to bring video editing and generation capabilities into Codex in the ChatGPT desktop app. Creators can describe a video, provide source footage, and request changes. Drafts can move into the web editor for refinement. CapCut also points to EditPilot, Generative and Interactive Edit, and AI-powered image, video, and audio generation.",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/chatgpt-video-editor-2026-capcut-named-a-top-choice-for-generating-and-refining-videos-through-natural-language-instructions-by-software-experts-302958560.html",
+        "facts": [
+          "CapCut is adding natural-language editing to ChatGPT desktop.",
+          "CapCut announced plans at CapCut World in Los Angeles to bring video editing and generation capabilities into Codex in the ChatGPT desktop app.",
+          "Creators can describe a video, provide source footage, and request changes.",
+          "Drafts can move into the web editor for refinement.",
+          "CapCut also points to EditPilot, Generative and Interactive Edit, and AI-powered image, video, and audio generation."
+        ],
+        "suggestions": [
+          "How does natural-language editing work inside ChatGPT desktop?",
+          "What can creators do after they provide source footage?",
+          "What other AI tools does CapCut point to?"
+        ],
+        "density": 0.228,
+        "quiz": {
+          "question": "What can creators do in CapCut's natural-language editing flow?",
+          "choices": [
+            "Describe a video, provide source footage, and request changes",
+            "Upload only text captions and get a finished film automatically",
+            "Export drafts only to a mobile app for review",
+            "Edit videos without any source footage or instructions"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
+      "id": "gen-orca-lets-you-run-a-fleet-of-bots-with-your-own",
+      "title": "Orca lets you run a fleet of bots with your own subscription",
+      "topic": "Repo Radar",
+      "summary": "It has 162,286 stars on GitHub, and gained 15,240 stars this week on GitHub Trending. Run agents across desktop, mobile, and remote runtime.",
+      "videoUrl": "https://codexsys-7.github.io/dailyspark-media/reels/orca-lets-you-run-a-fleet-of-bots-with-your-own.mp4",
+      "thumbnailUrl": "https://codexsys-7.github.io/dailyspark-media/thumbs/orca-lets-you-run-a-fleet-of-bots-with-your-own.jpg",
+      "durationSec": 34,
+      "source": {
+        "name": "GitHub",
+        "url": "https://github.com/stablyai/orca"
+      },
+      "date": "2026-12-07",
+      "burnedCaptions": true,
+      "channel": "repo-radar",
+      "format": "explainer",
+      "contextPack": {
+        "script": "Orca. A trending open source tool for bots inside your agent IDE. Run agents across desktop, mobile, and remote runtime. It has 162,286 stars on GitHub, and gained 15,240 stars this week on GitHub Trending. The README says it brings your own Claude Code or Codex, plus your local or remote machines and tools. Ask from Slack or your phone, then review the work in Orca or step in when needed. A Show HN post titled Orca – AI Game Engine shows someone built with it.",
+        "sourceUrl": "https://github.com/stablyai/orca",
+        "facts": [
+          "Orca is a trending open source tool for bots inside your agent IDE.",
+          "It can run agents across desktop, mobile, and remote runtime.",
+          "The README says it brings your own Claude Code or Codex, plus your local or remote machines and tools.",
+          "You can ask from Slack or your phone, then review the work in Orca or step in when needed.",
+          "The GitHub repo has 162,286 stars and gained 15,240 stars this week on GitHub Trending."
+        ],
+        "suggestions": [
+          "How does Orca let you use your own Claude Code or Codex?",
+          "What does it mean to run agents across desktop, mobile, and remote runtime?",
+          "Why might someone ask from Slack or their phone instead of directly in Orca?"
+        ],
+        "density": 0.345,
+        "quiz": {
+          "question": "According to the script, where can you ask Orca to do work from?",
+          "choices": [
+            "Slack or your phone",
+            "Only a web browser",
+            "Only a desktop app",
+            "Only a remote server"
+          ],
+          "answerIndex": 0
+        }
+      }
+    },
+    {
       "id": "gen-fbi-warns-ai-is-helping-hackers-automate-attacks",
       "title": "FBI warns AI is helping hackers automate attacks on US targets",
       "topic": "AI Cyberattacks",
